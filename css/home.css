@@ -1883,7 +1883,9 @@ font-weight: bold;
     font-size: 16px;
 }
 .b-contact-title p{
-    font-size: 17px !important
+    font-size: 17px !important;
+        margin-top: 30px;
+    
 }
 
 /*@media screen and (max-width: 400px){

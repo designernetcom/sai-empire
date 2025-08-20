@@ -562,10 +562,12 @@ select.m-select + span.fa{
 
 .row.m-smallPadding{
     margin: 0 -5px;
+    margin-bottom: -30px;
 }
 
 .row.m-smallPadding > div{
     padding: 0 5px;
+    margin-bottom: -20px;
 }
 
 .m-listingsTwo .b-items__cars-one-info-price{

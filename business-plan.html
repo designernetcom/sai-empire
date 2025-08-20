@@ -173,12 +173,18 @@
   height: auto;     /* keep aspect ratio */
   margin: 0 auto;   /* center image */
 }
+/* ✅ Mobile view ke liye */
+@media (max-width: 768px) {
+  .b-search__main-form p {
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+  }
+}
+
 </style>
 
 
-
-
-    <section class="b-search">
+    <section class="b-search" >
         <div class="container">
             <h1 class="wow zoomInUp" data-wow-delay="0.3s"></h1>
             <div class="b-search__main wow zoomInUp" data-wow-delay="0.3s">
@@ -190,10 +196,20 @@
         </div>
     </section>
     <!--b-search-->
+    
+    
+    <style>
+        /* ✅ Mobile view only */
+@media (max-width: 768px) {
+  .b-world .container {
+    margin-top: 30px !important;
+  }
+}
 
+    </style>
 
     <section class="b-world" style="background-image:url(images/backgrounds/reviews.jpg)">
-        <div class="container">
+        <div class="container"  style="margin-top: -160px;">
             <div class="row">
                 <div class="col-sm-6 col-xs-12" style="margin-top: 20px !important;">
 
@@ -503,154 +519,140 @@
     </div>
     <!--b-features-->
 
-    <div class="b-info1">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-3 col-xs-6 logo-wrapper">
-                    <div class="b-nav__logo b-nav__logo1 wow slideInLeft" data-wow-delay="0.3s">
-                        <h3><a href="index.html"><img loading="lazy" src="./images/logo/logo.png"></a></h3>
-                        <!-- <h2><a href="index.html"><img loading="lazy" src="./images/logo/logo.png"></a></h2> -->
+<div class="branches-wrapper">
+  <div class="branches-container">
 
-                    </div>
-                    <!--<aside class="b-info__aside wow zoomInLeft" data-wow-delay="0.3s">
-							<article class="b-info__aside-article">
-								
-						<div class="b-nav__logo wow slideInLeft" data-wow-delay="0.3s">
-							<h3><a href="index.html">&nbsp;</a></h3>
-							<h2><a href="index.html"></a></h2>
-						
-					</div> 
+    <!-- Logo -->
+    <div class="branches-logo">
+      <a href="index.html">
+        <img src="./images/logo/logo.png" alt="Sai Empire Logo">
+      </a>
+    </div>
 
-				</br>
-							</article> 
-							<article class="b-info__aside-article">
-								<h3>About us</h3>
-								<p>SaiEmpire, established in the year 2008, is a premium car rental and finance company. Our name spells unflinching trust. We have been committed to provide world class services in the industry since a decade. With more than 1250+ of our best vehicles running on Indian roads, we offer unbeatable services time and again. </p>
-							</article>
-							<a href="about.html" class="btn m-btn">Read More<span class="fa fa-angle-right"></span></a>
-						</aside> -->
-                    <!-- <div class="b-nav__logo" style="padding: 0 !important; background:none; margin-top: 40px;" >
-								<h3><a href="home.html">Sai<span>Empire Services (OPC) PVT. LTD.</span></a></h3>
-							</div> -->
-                </div>
-  <div class="col-md-3 col-sm-12">
-  <address class="b-info__contacts wow zoomInUp" data-wow-delay="0.3s">
-    <p>Pune Branch Address</p>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-map-marker"></span>
-      <em><b>K506. Megha Centre, Near Magar patta City, Hadapsar, Pune 411028</b></em>
-    </div><br><br>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-phone"></span>
-      <em class="blink_me"><b>Phone: (+91) 7700971999</b></em>
-    </div>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-envelope"></span>
-      <em><b>Email: saiempire26@gmail.com</b></em>
-    </div>
-  </address>
-  <address class="b-info__map">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.5415851247876!2d73.92386541489243!3d18.504412487418364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMwJzE1LjkiTiA3M8KwNTUnMzMuOCJF!5e0!3m2!1sen!2sin!4v1563959425195!5m2!1sen!2sin"
-      allowfullscreen="" loading="lazy"></iframe>
-  </address>
-</div>
+    <!-- Branches Grid -->
+    <div class="branches-grid">
 
-<div class="col-md-3 col-sm-12">
-  <address class="b-info__contacts wow zoomInUp" data-wow-delay="0.3s">
-    <p>Pune Branch Address</p>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-map-marker"></span>
-      <em><b>Office no 6, Akshay Complex Behind Surya Electronics, Near Aishwarya Hotel, Thermax
-        Chowk, Chinchwad </b></em>
-    </div><br>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-phone"></span>
-      <em class="blink_me"><b>Phone: (+91) 8657102814</b></em>
-    </div>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-envelope"></span>
-      <em><b>Email: saiempire26@gmail.com</b></em>
-    </div>
-  </address>
-  <address class="b-info__map">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.062245276132!2d73.79221081489486!3d18.661202587327335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x4055dc6412437cd6!2zMTjCsDM5JzQwLjMiTiA3M8KwNDcnMzkuOCJF!5e0!3m2!1sen!2sin!4v1649841073870!5m2!1sen!2sin"
-      allowfullscreen="" loading="lazy"></iframe>
-  </address>
-</div>
+      <!-- Pune Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Pune Branch</strong></h3>
+        <p><span class=""></span> K506. Megha Centre, Near Magarpatta City, Hadapsar, Pune 411028</p>
+        <p><span class="fa fa-phone"></span> (+91) 7700971999</p>
+        <p><span class="fa fa-envelope"></span> saiempire26@gmail.com</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.5415851247876!2d73.92386541489243!3d18.504412487418364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMwJzE1LjkiTiA3M8KwNTUnMzMuOCJF!5e0!3m2!1sen!2sin!4v1563959425195!5m2!1sen!2sin" loading="lazy"></iframe>
+      </div>
 
-<div class="col-md-3 col-sm-12">
-  <address class="b-info__contacts wow zoomInUp" data-wow-delay="0.3s">
-    <p>Vashi Branch Address</p>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-map-marker"></span>
-      <em><b>Haware Infotech Park, Office No. 1104, Plot No. 39/3, Sector - 30A, Vashi, Navi Mumbai - 400 703.</b></em>
-    </div><br>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-phone"></span>
-      <em class="blink_me"><b>Phone: (+91) 8369026036</b></em>
-    </div>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-envelope"></span>
-      <em><b>Email: vashi@saiempireservices.in</b></em>
-    </div>
-  </address>
-  <address class="b-info__map">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.9542625702575!2d72.99672527466495!3d19.065748452295338!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c14e84cbb1cf%3A0xec7d66136f702da4!2sHaware%20Infotech%20Park%2C%20Sector%2030A%2C%20Vashi%2C%20Navi%20Mumbai%2C%20Maharashtra%20400703!5e0!3m2!1sen!2sin!4v1710305931318!5m2!1sen!2sin"
-      allowfullscreen="" loading="lazy"></iframe>
-  </address>
-</div>
+      <!-- Chinchwad Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Chinchwad Branch</strong></h3>
+        <p><span class=""></span> Office no 6, Akshay Complex, Thermax Chowk, Chinchwad</p>
+        <p><span class="fa fa-phone"></span> (+91) 8657102814</p>
+        <p><span class="fa fa-envelope"></span> saiempire26@gmail.com</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.062245276132!2d73.79221081489486!3d18.661202587327335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x4055dc6412437cd6!2zMTjCsDM5JzQwLjMiTiA3M8KwNDcnMzkuOCJF!5e0!3m2!1sen!2sin!4v1649841073870!5m2!1sen!2sin " loading="lazy"></iframe>
+      </div>
 
-<div class="col-md-3 col-sm-12">
-  <address class="b-info__contacts wow zoomInUp" data-wow-delay="0.3s">
-    <p>Andheri Branch Address</p>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-map-marker"></span>
-      <em><b>Midas Unit No.403 Sahar Plaza Kondivita Village Mathurdas Vasanji Rd, Andheri Kurla Rd, Near JB Nagar Chakala Metro Station, Mumbai 400059</b></em>
-    </div><br>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-phone"></span>
-      <em><b class="blink_me">Phone: (+91) 9004457954</b></em>
-    </div>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-envelope"></span>
-      <em><b>Email: andheri@saiempireservices.in</b></em>
-    </div>
-  </address>
-  <address class="b-info__map">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3769.8759692456!2d72.86596157520634!3d19.113096382099148!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTnCsDA2JzQ3LjIiTiA3MsKwNTInMDYuNyJF!5e0!3m2!1sen!2sin!4v1754459167248!5m2!1sen!2sin"
-      allowfullscreen="" loading="lazy"></iframe>
-  </address>
-</div>
+      <!-- Vashi Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Vashi Branch</strong></h3>
+        <p><span class=""></span> Haware Infotech Park, Office No. 1104, Vashi, Navi Mumbai</p>
+        <p><span class="fa fa-phone"></span> (+91) 8369026036</p>
+        <p><span class="fa fa-envelope"></span> vashi@saiempireservices.in</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3770.9542273651905!2d72.9993333!3d19.065749999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTnCsDAzJzU2LjciTiA3MsKwNTknNTcuNiJF!5e0!3m2!1sen!2sin!4v1755605294503!5m2!1sen!2sin" loading="lazy"></iframe>
+      </div>
 
-<div class="col-md-3 col-sm-12">
-  <address class="b-info__contacts wow zoomInUp" data-wow-delay="0.3s">
-    <p>Banglore Branch Address</p>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-map-marker"></span>
-      <em><b>18/ 1, 4th N, Block, opp planet honda showroom, dr Rajajinagar , Banglore -10</b></em>
-    </div><br>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-phone"></span>
-      <em><b class="blink_me">Phone: (+91) 7411702999</b></em>
-    </div>
-    <div class="b-info__contacts-item">
-      <span class="fa fa-envelope"></span>
-      <em><b>Email: andheri@saiempireservices.in</b></em>
-    </div>
-  </address>
-  <address class="b-info__map">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3887.7887629263773!2d77.5575971750767!3d12.985358387331267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDU5JzA3LjMiTiA3N8KwMzMnMzYuNiJF!5e0!3m2!1sen!2sin!4v1755591161794!5m2!1sen!2sin"
-      allowfullscreen="" loading="lazy"></iframe>
-  </address>
-</div>
+      <!-- Andheri Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Andheri Branch</strong></h3>
+        <p><span class=""></span> Midas Unit No.403 Sahar Plaza, Near JB Nagar Metro, Mumbai 400059</p>
+        <p><span class="fa fa-phone"></span> (+91) 9004457954</p>
+        <p><span class="fa fa-envelope"></span> andheri@saiempireservices.in</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4112.799709269745!2d72.86856000591663!3d19.113053005335285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTnCsDA2JzQ3LjIiTiA3MsKwNTInMDYuNyJF!5e0!3m2!1sen!2sin!4v1755605665283!5m2!1sen!2sin" loading="lazy"></iframe>
+      </div>
+
+      <!-- Bangalore Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Bangalore Branch</strong></h3>
+        <p><span class=""></span> 18/1, 4th N Block, Opp Planet Honda Showroom, Rajajinagar, Bangalore - 10</p>
+        <p><span class="fa fa-phone"></span> (+91) 7411702999</p>
+        <p><span class="fa fa-envelope"></span> bangalore@saiempireservices.in</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3887.7887204806157!2d77.5601667!3d12.985361099999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDU5JzA3LjMiTiA3N8KwMzMnMzYuNiJF!5e0!3m2!1sen!2sin!4v1755605464805!5m2!1sen!2sin" loading="lazy"></iframe>
+      </div>
+
     </div>
   </div>
 </div>
+
+<!-- CSS -->
+<style>
+.branches-wrapper {
+  background: #f9f9f9;
+  padding: 20px;
+    padding-left: 125px;
+  overflow-x: auto; /* enables horizontal scroll on small screens */
+}
+
+.branches-container {
+  max-width: 100%;
+}
+
+.branches-logo {
+  text-align: left;
+  margin-bottom: 20px;
+}
+.branches-logo img {
+  max-width: 160px;
+  height: auto;
+}
+
+.branches-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: nowrap; /* keeps all cards in single row */
+}
+
+.branch-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  flex: 0 0 240px; /* small fixed width per card */
+}
+
+.branch-title {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.branch-card p {
+  margin: 4px 0;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.branch-card iframe {
+  width: 100%;
+  height: 120px;
+  border: 0;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+/* Mobile view fix */
+@media (max-width: 768px) {
+  .branches-grid {
+    flex-wrap: wrap;   /* allow wrapping */
+    flex-direction: column; /* one below another */
+  }
+
+  .branch-card {
+    flex: 1 1 100%;  /* full width */
+    max-width: 100%; 
+  }
+  .branches-wrapper {
+padding-left: 20px;
+}
+}
+
+</style>
 
             </div>
         </div>

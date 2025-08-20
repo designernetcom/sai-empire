@@ -906,7 +906,11 @@ padding-left:100px;		}
     }
     
     .b-contact .row > div{
-        width:100%;
+        width: 100%;
+        padding-right: 25px;
+        padding-left: 25px;
+        padding-bottom: 15px;
+        padding-top: 15px;
     }
     
     .b-contact-title{
