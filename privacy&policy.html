@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sai Empire | Gallery</title>
+
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png" />
+
+    <link href="css/master.css" rel="stylesheet">
+
+    <!-- SWITCHER -->
+    <link rel="stylesheet" id="switcher-css" type="text/css" href="assets/switcher/css/switcher.css" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="assets/switcher/css/color1.css" title="color1" media="all" data-default-color="true" />
+    <link rel="alternate stylesheet" type="text/css" href="assets/switcher/css/color2.css" title="color2" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="assets/switcher/css/color3.css" title="color3" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="assets/switcher/css/color4.css" title="color4" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="assets/switcher/css/color5.css" title="color5" media="all" />
+    <link rel="alternate stylesheet" type="text/css" href="assets/switcher/css/color6.css" title="color6" media="all" />
+
+    <!--[if lt IE 9]>
+		<script src="//oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+		<script src="//oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+		<![endif]-->
+    <style>
+        #myImg {
+
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #myImg:hover {
+            opacity: 0.7;
+        }
+
+        /* The Modal (background) */
+        .modal {
+            display: none;
+            /* Hidden by default */
+            position: fixed;
+            /* Stay in place */
+            z-index: 1;
+            /* Sit on top */
+            padding-top: 100px;
+            /* Location of the box */
+            left: 0;
+            top: 100px;
+            width: 100%;
+            /* Full width */
+            height: 100%;
+            /* Full height */
+            overflow: auto;
+            /* Enable scroll if needed */
+            background-color: rgb(0, 0, 0);
+            /* Fallback color */
+            background-color: rgba(0, 0, 0, 0.9);
+            /* Black w/ opacity */
+        }
+
+        /* Modal Content (image) */
+        .modal-content {
+            margin: auto;
+            display: block;
+            width: 80%;
+            max-width: 700px;
+        }
+
+        /* Caption of Modal Image */
+        #caption {
+            margin: auto;
+            display: block;
+            width: 80%;
+            max-width: 700px;
+            text-align: center;
+            color: #ccc;
+            padding: 10px 0;
+            height: 100px;
+        }
+
+        /* Add Animation */
+        .modal-content,
+        #caption {
+            -webkit-animation-name: zoom;
+            -webkit-animation-duration: 0.6s;
+            animation-name: zoom;
+            animation-duration: 0.6s;
+        }
+
+        @-webkit-keyframes zoom {
+            from {
+                -webkit-transform: scale(0)
+            }
+
+            to {
+                -webkit-transform: scale(1)
+            }
+        }
+
+        @keyframes zoom {
+            from {
+                transform: scale(0)
+            }
+
+            to {
+                transform: scale(1)
+            }
+        }
+
+        /* The Close Button */
+        .close {
+            position: absolute;
+            top: 95px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #bbb;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* 100% Image Width on Smaller Screens */
+        @media only screen and (max-width: 700px) {
+            .modal-content {
+                width: 100%;
+            }
+        }
+
+
+
+        a.fancybox img {
+            border: none;
+            box-shadow: 0 1px 7px rgba(0, 0, 0, 0.6);
+            -o-transform: scale(1, 1);
+            -ms-transform: scale(1, 1);
+            -moz-transform: scale(1, 1);
+            -webkit-transform: scale(1, 1);
+            transform: scale(1, 1);
+            -o-transition: all 0.2s ease-in-out;
+            -ms-transition: all 0.2s ease-in-out;
+            -moz-transition: all 0.2s ease-in-out;
+            -webkit-transition: all 0.2s ease-in-out;
+            transition: all 0.2s ease-in-out;
+        }
+
+        a.fancybox:hover img {
+            position: relative;
+            z-index: 999;
+            -o-transform: scale(5.03, 1.03);
+            -ms-transform: scale(.03, 1.03);
+            -moz-transform: scale(1.03, 1.03);
+            -webkit-transform: scale(1.03, 1.03);
+            transform: scale(1.03, 1.03);
+        }
+    </style>
+</head>
+
+<body class="m-contacts" data-scrolling-animations="true">
+
+    <!-- Loader -->
+
+    <!-- Loader end -->
+    <!-- Start Switcher -->
+    <!-- <header class="b-topBar wow slideInDown" data-wow-delay="0.7s">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-3 col-xs-6">
+						<div class="b-topBar__addr" style="color:white;">
+							<span class="fa fa-envelope"></span>
+							saiempire26@gmail.com
+						</div>
+					</div>
+					<div class="col-md-5 col-xs-6">
+						<div class="b-topBar__tel" style="color:white;">
+							<span class="fa fa-phone"></span>
+							Pune Branch:(+91)7700971999 / Nagpur:(+91)9359754427
+						</div>
+					</div>
+					
+							<div class="col-md-3 col-xs-6">
+						<div class="" >
+							
+							<div class="sonar-wrapper">
+	<div class="sonar-emitter"><a href="https://www.youtube.com/watch?v=XY3ioaSlSN4&feature=youtu.be"><span class="fa fa-youtube fa-2x" style="padding-top:3px;padding-left:5px;color:white"></span></a>
+    <div class="sonar-wave"></div>
+  </div>
+</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header> -->
+    <!--b-topBar-->
+
+    <nav class="b-nav" style="position: fixed; z-index: 999; width: 100%; background: white;">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-3 col-xs-4">
+                    <div class="b-nav__logo wow slideInLeft" data-wow-delay="0.3s">
+                        <h3><a href="index.html"><img loading="lazy" src="./images/logo/logo.png"></a></h3>
+                        <!-- <h2><a href="index.html"><img loading="lazy" src="./images/logo/logo.png"></a></h2> -->
+                    </div>
+                </div>
+                <div class="col-sm-9 col-xs-8">
+                    <div class="b-nav__list wow slideInRight" data-wow-delay="0.3s">
+                        <div class="navbar-header">
+                            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#nav">
+                                <span class="sr-only">Toggle navigation</span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                            </button>
+                        </div>
+                        <div class="collapse navbar-collapse navbar-main-slide" id="nav">
+                            <ul class="navbar-nav-menu">
+                                <li class="">
+                                    <a href="index.html">Home <span class=""></span></a>
+
+                                </li>
+                                <li><a href="about.html">About Us</a></li>
+
+
+
+                                <li class="dropdown">
+                                    <a class="dropdown-toggle" data-toggle='dropdown' href="#">Services<span class="fa fa-caret-down"></span></a>
+                                    <ul class="dropdown-menu h-nav">
+                                        <li><a href="business-plan.html">Business Plan</a></li>
+                                        <li><a href="car-on-rent.html">Car on rent</a></li>
+                                        <li><a href="finance.html">Finance</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="gallery.html">Gallery</a></li>
+                                <li class="dropdown">
+                                    <a class="dropdown-toggle" data-toggle='dropdown' href="#">Policy<span
+                                            class="fa fa-caret-down"></span></a>
+                                    <ul class="dropdown-menu h-nav">
+                                        <li><a href="privacy&policy.html">Privacy & Policy</a></li>
+                                        <li><a href="terms&cond.html">Terms & Conditions</a></li>
+                                        <!-- <li><a href="finance.html">Finance</a></li> -->
+                                    </ul>
+                                </li>
+                                <li><a href="contacts.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!--b-nav-->
+
+    <section class="b-pageHeader">
+        <div class="container">
+            <h1 class=" wow zoomInLeft" data-wow-delay="0.5s"></br></br></h1>
+
+        </div>
+    </section>
+    <!--b-pageHeader-->
+   <section class="custom-banner">
+  <div class="custom-banner-img">
+    <img src="./assets/Sai Banner.jpg" alt="Header Banner">
+  </div>
+</section>
+
+<style>
+.custom-banner {
+    margin-top: 61px;
+  width: 100%;
+}
+
+.custom-banner-img img {
+  display: block;
+  width: 100%;      /* always fill container width */
+  height: auto;     /* keep aspect ratio */
+  margin: 0 auto;   /* center image */
+}
+</style>
+
+
+
+
+
+
+<style>
+    /* Default (Desktop View) */
+.privacy-container {
+  margin-left: -125px; /* jaise aapne pehle diya tha */
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .privacy-container {
+    margin-left: 0;   /* Mobile par margin reset */
+    padding: 0 15px;  /* Thoda padding for readability */
+  }
+}
+
+.privacy-section {
+  padding: 0px 10px;
+  margin: 35px auto;
+  max-width: 1000px;
+  background: #fff;
+  border-radius: 10px;
+  /* box-shadow: 0 2px 8px rgba(0,0,0,0.1); */
+}
+
+.privacy-section h1, 
+.privacy-section h2, 
+.privacy-section h3, 
+.privacy-section h4 {
+  color: #333;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+.privacy-section p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.privacy-section ul {
+  margin: 15px 0 20px 0px;
+}
+
+.privacy-section li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+</style>
+
+<section class="privacy-section">
+  <div class="container privacy-container">
+    <div class="row">
+      <div class="col-md-12">
+        <h1 class="section-title"><strong>Privacy Policy</strong></h1>
+ <p><em>Last updated: July 31, 2025</em></p>
+<p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
+<p>We use Your Personal data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy. This Privacy Policy has been created with the help of the <a href="#" target="_blank">Privacy Policy Generator</a>.</p>
+<h2><strong>Interpretation and Definitions</strong></h2>
+<h3>Interpretation</h3>
+<p>The words of which the initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.</p>
+<h3>Definitions</h3>
+<p>For the purposes of this Privacy Policy:</p>
+<ul>
+<li>
+<p><strong>Account</strong> means a unique account created for You to access our Service or parts of our Service.</p>
+</li>
+<li>
+<p><strong>Affiliate</strong> means an entity that controls, is controlled by or is under common control with a party, where &quot;control&quot; means ownership of 50% or more of the shares, equity interest or other securities entitled to vote for election of directors or other managing authority.</p>
+</li>
+<li>
+<p><strong>Company</strong> (referred to as either &quot;the Company&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot; in this Agreement) refers to  aditya international school.</p>
+</li>
+<li>
+<p><strong>Cookies</strong> are small files that are placed on Your computer, mobile device or any other device by a website, containing the details of Your browsing history on that website among its many uses.</p>
+</li>
+<li>
+<p><strong>Country</strong> refers to: Maharashtra,  India</p>
+</li>
+<li>
+<p><strong>Device</strong> means any device that can access the Service such as a computer, a cellphone or a digital tablet.</p>
+</li>
+<li>
+<p><strong>Personal Data</strong> is any information that relates to an identified or identifiable individual.</p>
+</li>
+<li>
+<p><strong>Service</strong> refers to the Website.</p>
+</li>
+<li>
+<p><strong>Service Provider</strong> means any natural or legal person who processes the data on behalf of the Company. It refers to third-party companies or individuals employed by the Company to facilitate the Service, to provide the Service on behalf of the Company, to perform services related to the Service or to assist the Company in analyzing how the Service is used.</p>
+</li>
+<li>
+<p><strong>Usage Data</strong> refers to data collected automatically, either generated by the use of the Service or from the Service infrastructure itself (for example, the duration of a page visit).</p>
+</li>
+<li>
+<p><strong>Website</strong> refers to  aditya international school, accessible from <a href="#" rel="external nofollow noopener" target="_blank"> aditya-school.com</a></p>
+</li>
+<li>
+<p><strong>You</strong> means the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable.</p>
+</li>
+</ul>
+<h2><strong>Collecting and Using Your Personal Data</strong></h2>
+<h3>Types of Data Collected</h3>
+<h4>Personal Data</h4>
+<p>While using Our Service, We may ask You to provide Us with certain personally identifiable information that can be used to contact or identify You. Personally identifiable information may include, but is not limited to:</p>
+<ul>
+<li>
+<p>Email address</p>
+</li>
+<li>
+<p>First name and last name</p>
+</li>
+<li>
+<p>Phone number</p>
+</li>
+<li>
+<p>Usage Data</p>
+</li>
+</ul>
+<h4>Usage Data</h4>
+<p>Usage Data is collected automatically when using the Service.</p>
+<p>Usage Data may include information such as Your Device's Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our Service that You visit, the time and date of Your visit, the time spent on those pages, unique device identifiers and other diagnostic data.</p>
+<p>When You access the Service by or through a mobile device, We may collect certain information automatically, including, but not limited to, the type of mobile device You use, Your mobile device unique ID, the IP address of Your mobile device, Your mobile operating system, the type of mobile Internet browser You use, unique device identifiers and other diagnostic data.</p>
+<p>We may also collect information that Your browser sends whenever You visit our Service or when You access the Service by or through a mobile device.</p>
+<h4><strong>Tracking Technologies and Cookies</strong></h4>
+<p>We use Cookies and similar tracking technologies to track the activity on Our Service and store certain information. Tracking technologies used are beacons, tags, and scripts to collect and track information and to improve and analyze Our Service. The technologies We use may include:</p>
+<ul>
+<li><strong>Cookies or Browser Cookies.</strong> A cookie is a small file placed on Your Device. You can instruct Your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, if You do not accept Cookies, You may not be able to use some parts of our Service. Unless you have adjusted Your browser setting so that it will refuse Cookies, our Service may use Cookies.</li>
+<li><strong>Web Beacons.</strong> Certain sections of our Service and our emails may contain small electronic files known as web beacons (also referred to as clear gifs, pixel tags, and single-pixel gifs) that permit the Company, for example, to count users who have visited those pages or opened an email and for other related website statistics (for example, recording the popularity of a certain section and verifying system and server integrity).</li>
+</ul>
+<p>Cookies can be &quot;Persistent&quot; or &quot;Session&quot; Cookies. Persistent Cookies remain on Your personal computer or mobile device when You go offline, while Session Cookies are deleted as soon as You close Your web browser. You can learn more about cookies on <a href="#" target="_blank">TermsFeed website</a> article.</p>
+<p>We use both Session and Persistent Cookies for the purposes set out below:</p>
+<ul>
+<li>
+<p><strong>Necessary / Essential Cookies</strong></p>
+<p>Type: Session Cookies</p>
+<p>Administered by: Us</p>
+<p>Purpose: These Cookies are essential to provide You with services available through the Website and to enable You to use some of its features. They help to authenticate users and prevent fraudulent use of user accounts. Without these Cookies, the services that You have asked for cannot be provided, and We only use these Cookies to provide You with those services.</p>
+</li>
+<li>
+<p><strong>Cookies Policy / Notice Acceptance Cookies</strong></p>
+<p>Type: Persistent Cookies</p>
+<p>Administered by: Us</p>
+<p>Purpose: These Cookies identify if users have accepted the use of cookies on the Website.</p>
+</li>
+<li>
+<p><strong>Functionality Cookies</strong></p>
+<p>Type: Persistent Cookies</p>
+<p>Administered by: Us</p>
+<p>Purpose: These Cookies allow us to remember choices You make when You use the Website, such as remembering your login details or language preference. The purpose of these Cookies is to provide You with a more personal experience and to avoid You having to re-enter your preferences every time You use the Website.</p>
+</li>
+</ul>
+<p>For more information about the cookies we use and your choices regarding cookies, please visit our Cookies Policy or the Cookies section of our Privacy Policy.</p>
+<h3><strong>Use of Your Personal Data</strong></h3>
+<p>The Company may use Personal Data for the following purposes:</p>
+<ul>
+<li>
+<p><strong>To provide and maintain our Service</strong>, including to monitor the usage of our Service.</p>
+</li>
+<li>
+<p><strong>To manage Your Account:</strong> to manage Your registration as a user of the Service. The Personal Data You provide can give You access to different functionalities of the Service that are available to You as a registered user.</p>
+</li>
+<li>
+<p><strong>For the performance of a contract:</strong> the development, compliance and undertaking of the purchase contract for the products, items or services You have purchased or of any other contract with Us through the Service.</p>
+</li>
+<li>
+<p><strong>To contact You:</strong> To contact You by email, telephone calls, SMS, or other equivalent forms of electronic communication, such as a mobile application's push notifications regarding updates or informative communications related to the functionalities, products or contracted services, including the security updates, when necessary or reasonable for their implementation.</p>
+</li>
+<li>
+<p><strong>To provide You</strong> with news, special offers and general information about other goods, services and events which we offer that are similar to those that you have already purchased or enquired about unless You have opted not to receive such information.</p>
+</li>
+<li>
+<p><strong>To manage Your requests:</strong> To attend and manage Your requests to Us.</p>
+</li>
+<li>
+<p><strong>For business transfers:</strong> We may use Your information to evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of Our assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding, in which Personal Data held by Us about our Service users is among the assets transferred.</p>
+</li>
+<li>
+<p><strong>For other purposes</strong>: We may use Your information for other purposes, such as data analysis, identifying usage trends, determining the effectiveness of our promotional campaigns and to evaluate and improve our Service, products, services, marketing and your experience.</p>
+</li>
+</ul>
+<p>We may share Your personal information in the following situations:</p>
+<ul>
+<li><strong>With Service Providers:</strong> We may share Your personal information with Service Providers to monitor and analyze the use of our Service,  to contact You.</li>
+<li><strong>For business transfers:</strong> We may share or transfer Your personal information in connection with, or during negotiations of, any merger, sale of Company assets, financing, or acquisition of all or a portion of Our business to another company.</li>
+<li><strong>With Affiliates:</strong> We may share Your information with Our affiliates, in which case we will require those affiliates to honor this Privacy Policy. Affiliates include Our parent company and any other subsidiaries, joint venture partners or other companies that We control or that are under common control with Us.</li>
+<li><strong>With business partners:</strong> We may share Your information with Our business partners to offer You certain products, services or promotions.</li>
+<li><strong>With other users:</strong> when You share personal information or otherwise interact in the public areas with other users, such information may be viewed by all users and may be publicly distributed outside.</li>
+<li><strong>With Your consent</strong>: We may disclose Your personal information for any other purpose with Your consent.</li>
+</ul>
+<h3><strong>Retention of Your Personal Data</strong></h3>
+<p>The Company will retain Your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use Your Personal Data to the extent necessary to comply with our legal obligations (for example, if we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies.</p>
+<p>The Company will also retain Usage Data for internal analysis purposes. Usage Data is generally retained for a shorter period of time, except when this data is used to strengthen the security or to improve the functionality of Our Service, or We are legally obligated to retain this data for longer time periods.</p>
+<h3><strong>Transfer of Your Personal Data</strong></h3>
+<p>Your information, including Personal Data, is processed at the Company's operating offices and in any other places where the parties involved in the processing are located. It means that this information may be transferred to — and maintained on — computers located outside of Your state, province, country or other governmental jurisdiction where the data protection laws may differ than those from Your jurisdiction.</p>
+<p>Your consent to this Privacy Policy followed by Your submission of such information represents Your agreement to that transfer.</p>
+<p>The Company will take all steps reasonably necessary to ensure that Your data is treated securely and in accordance with this Privacy Policy and no transfer of Your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of Your data and other personal information.</p>
+<h3><strong>Delete Your Personal Data</strong></h3>
+<p>You have the right to delete or request that We assist in deleting the Personal Data that We have collected about You.</p>
+<p>Our Service may give You the ability to delete certain information about You from within the Service.</p>
+<p>You may update, amend, or delete Your information at any time by signing in to Your Account, if you have one, and visiting the account settings section that allows you to manage Your personal information. You may also contact Us to request access to, correct, or delete any personal information that You have provided to Us.</p>
+<p>Please note, however, that We may need to retain certain information when we have a legal obligation or lawful basis to do so.</p>
+<h3><strong>Disclosure of Your Personal Data</strong></h3>
+<h4>Business Transactions</h4>
+<p>If the Company is involved in a merger, acquisition or asset sale, Your Personal Data may be transferred. We will provide notice before Your Personal Data is transferred and becomes subject to a different Privacy Policy.</p>
+<h4>Law enforcement</h4>
+<p>Under certain circumstances, the Company may be required to disclose Your Personal Data if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency).</p>
+<h4>Other legal requirements</h4>
+<p>The Company may disclose Your Personal Data in the good faith belief that such action is necessary to:</p>
+<ul>
+<li>Comply with a legal obligation</li>
+<li>Protect and defend the rights or property of the Company</li>
+<li>Prevent or investigate possible wrongdoing in connection with the Service</li>
+<li>Protect the personal safety of Users of the Service or the public</li>
+<li>Protect against legal liability</li>
+</ul>
+<h3><strong>Security of Your Personal Data</strong></h3>
+<p>The security of Your Personal Data is important to Us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While We strive to use commercially acceptable means to protect Your Personal Data, We cannot guarantee its absolute security.</p>
+<h2><strong>Children's Privacy</strong></h2>
+<p>Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13. If You are a parent or guardian and You are aware that Your child has provided Us with Personal Data, please contact Us. If We become aware that We have collected Personal Data from anyone under the age of 13 without verification of parental consent, We take steps to remove that information from Our servers.</p>
+<p>If We need to rely on consent as a legal basis for processing Your information and Your country requires consent from a parent, We may require Your parent's consent before We collect and use that information.</p>
+<h2><strong>Links to Other Websites</strong></h2>
+<p>Our Service may contain links to other websites that are not operated by Us. If You click on a third party link, You will be directed to that third party's site. We strongly advise You to review the Privacy Policy of every site You visit.</p>
+<p>We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.</p>
+<h2><strong>Changes to this Privacy Policy</strong></h2>
+<p>We may update Our Privacy Policy from time to time. We will notify You of any changes by posting the new Privacy Policy on this page.</p>
+<p>We will let You know via email and/or a prominent notice on Our Service, prior to the change becoming effective and update the &quot;Last updated&quot; date at the top of this Privacy Policy.</p>
+<p>You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.</p>
+<h2><strong>Contact Us</strong></h2>
+<p>If you have any questions about this Privacy Policy, You can contact us:</p>
+<ul>
+<li>
+<p>By email: info@aditya-school.com</p>
+</li>
+<li>
+<p>By visiting this page on our website: <a href="#" rel="external nofollow noopener" target="_blank">aditya-school.com</a></p>
+</li>
+<li>
+<p>By phone number: 8459096940</p>
+</li>
+</ul>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="b-features">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-9 col-md-offset-3 col-xs-6 col-xs-offset-6">
+                    <ul class="b-features__items">
+                        <li class="wow zoomInUp" data-wow-delay="0.3s" data-wow-offset="100">Low Prices, No Haggling</li>
+                        <li class="wow zoomInUp" data-wow-delay="0.3s" data-wow-offset="100">Largest Car Dealership</li>
+                        <li class="wow zoomInUp" data-wow-delay="0.3s" data-wow-offset="100">Finance </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--b-features-->
+
+<div class="branches-wrapper">
+  <div class="branches-container">
+
+    <!-- Logo -->
+    <div class="branches-logo">
+      <a href="index.html">
+        <img src="./images/logo/logo.png" alt="Sai Empire Logo">
+      </a>
+    </div>
+
+    <!-- Branches Grid -->
+    <div class="branches-grid">
+
+      <!-- Pune Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Pune Branch</strong></h3>
+        <p><span class=""></span> K506. Megha Centre, Near Magarpatta City, Hadapsar, Pune 411028</p>
+        <p><span class="fa fa-phone"></span> (+91) 7700971999</p>
+        <p><span class="fa fa-envelope"></span> saiempire26@gmail.com</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.5415851247876!2d73.92386541489243!3d18.504412487418364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDMwJzE1LjkiTiA3M8KwNTUnMzMuOCJF!5e0!3m2!1sen!2sin!4v1563959425195!5m2!1sen!2sin" loading="lazy"></iframe>
+      </div>
+
+      <!-- Chinchwad Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Chinchwad Branch</strong></h3>
+        <p><span class=""></span> Office no 6, Akshay Complex, Thermax Chowk, Chinchwad</p>
+        <p><span class="fa fa-phone"></span> (+91) 8657102814</p>
+        <p><span class="fa fa-envelope"></span> saiempire26@gmail.com</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.062245276132!2d73.79221081489486!3d18.661202587327335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x4055dc6412437cd6!2zMTjCsDM5JzQwLjMiTiA3M8KwNDcnMzkuOCJF!5e0!3m2!1sen!2sin!4v1649841073870!5m2!1sen!2sin " loading="lazy"></iframe>
+      </div>
+
+      <!-- Vashi Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Vashi Branch</strong></h3>
+        <p><span class=""></span> Haware Infotech Park, Office No. 1104, Vashi, Navi Mumbai</p>
+        <p><span class="fa fa-phone"></span> (+91) 8369026036</p>
+        <p><span class="fa fa-envelope"></span> vashi@saiempireservices.in</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3770.9542273651905!2d72.9993333!3d19.065749999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTnCsDAzJzU2LjciTiA3MsKwNTknNTcuNiJF!5e0!3m2!1sen!2sin!4v1755605294503!5m2!1sen!2sin" loading="lazy"></iframe>
+      </div>
+
+      <!-- Andheri Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Andheri Branch</strong></h3>
+        <p><span class=""></span> Midas Unit No.403 Sahar Plaza, Near JB Nagar Metro, Mumbai 400059</p>
+        <p><span class="fa fa-phone"></span> (+91) 9004457954</p>
+        <p><span class="fa fa-envelope"></span> andheri@saiempireservices.in</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d4112.799709269745!2d72.86856000591663!3d19.113053005335285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTnCsDA2JzQ3LjIiTiA3MsKwNTInMDYuNyJF!5e0!3m2!1sen!2sin!4v1755605665283!5m2!1sen!2sin" loading="lazy"></iframe>
+      </div>
+
+      <!-- Bangalore Branch -->
+      <div class="branch-card">
+        <h3 class="branch-title"><strong>Bangalore Branch</strong></h3>
+        <p><span class=""></span> 18/1, 4th N Block, Opp Planet Honda Showroom, Rajajinagar, Bangalore - 10</p>
+        <p><span class="fa fa-phone"></span> (+91) 7411702999</p>
+        <p><span class="fa fa-envelope"></span> bangalore@saiempireservices.in</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3887.7887204806157!2d77.5601667!3d12.985361099999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDU5JzA3LjMiTiA3N8KwMzMnMzYuNiJF!5e0!3m2!1sen!2sin!4v1755605464805!5m2!1sen!2sin" loading="lazy"></iframe>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- CSS -->
+<style>
+.branches-wrapper {
+  background: #f9f9f9;
+  padding: 20px;
+    padding-left: 125px;
+  overflow-x: auto; /* enables horizontal scroll on small screens */
+}
+
+.branches-container {
+  max-width: 100%;
+}
+
+.branches-logo {
+  text-align: left;
+  margin-bottom: 20px;
+}
+.branches-logo img {
+  max-width: 160px;
+  height: auto;
+}
+
+.branches-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: nowrap; /* keeps all cards in single row */
+}
+
+.branch-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  flex: 0 0 240px; /* small fixed width per card */
+}
+
+.branch-title {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.branch-card p {
+  margin: 4px 0;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.branch-card iframe {
+  width: 100%;
+  height: 120px;
+  border: 0;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+/* Mobile view fix */
+@media (max-width: 768px) {
+  .branches-grid {
+    flex-wrap: wrap;   /* allow wrapping */
+    flex-direction: column; /* one below another */
+  }
+
+  .branch-card {
+    flex: 1 1 100%;  /* full width */
+    max-width: 100%; 
+  }
+  .branches-wrapper {
+padding-left: 20px;
+}
+}
+
+</style>
+
+            </div>
+        </div>
+    </div>
+    <!--b-info-->
+<style>
+    
+   /* ✅ Desktop view: Equal size cards and maps in one row */
+  @media (min-width: 992px) {
+  .logo-wrapper {
+    padding-left: 0 !important;
+    margin-left: -80px; /* You can increase to -60px or more if needed */
+  }
+}
+      @media (min-width: 768px) {
+    .b-info1 .row {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 20px;
+    }
+    
+    .b-info1 .col-md-3 {
+      flex: 1;
+      max-width: 25%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+    }
+
+    .b-info__map {
+      flex: 1;
+                  margin-top: 151px; /* 👈 Moves the map down to align with email */
+    }
+
+    .b-info__map iframe {
+      width: 100%;
+      height: 220px; /* 👈 Equal height for all maps */
+      display: block;
+      border: none;
+    }
+
+    .b-info__contacts {
+      text-align: left;
+      padding: 10px 5px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 220px; /* 👈 Ensures all contact sections match map height */
+      box-sizing: border-box;
+    }
+
+    .b-info__contacts p {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .b-info__contacts-item {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .b-info__contacts-item span {
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .b-info__contacts-item em {
+      font-style: normal;
+    }
+  }
+  @media (max-width: 767px) {
+    .b-info1 .col-xs-6,
+    .b-info1 .col-sm-12,
+    .b-info1 .col-md-3 {
+      width: 100% !important;
+      margin-bottom: 20px;
+    }
+
+    .b-info__contacts p {
+      font-size: 16px;
+      font-weight: bold;
+      text-align: left;
+    }
+
+    .b-info__contacts-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+
+    .b-info__contacts-item span {
+      width: 25px;
+      font-size: 16px;
+      padding-top: 2px;
+    }
+
+    .b-info__contacts-item em {
+      font-size: 14px;
+      display: block;
+    }
+
+    .b-info__map iframe {
+      width: 100%;
+      height: 200px;
+    }
+
+    .b-nav__logo img {
+      display: block;
+      margin: 0 auto;
+      max-width: 150px;
+    }
+  }
+      @keyframes blinker {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .blinking {
+      animation: blinker 1s linear infinite;
+      color: #ffba3c !important;
+      font-weight: bold;
+    }
+</style>
+    <!--b-info-->
+
+    <footer class="b-footer">
+        <a id="to-top" href="#this-is-top"><i class="fa fa-chevron-up"></i></a>
+        <div class="container">
+            <div class="row">
+
+                <div class="b-footer__company wow fadeInLeft col-md-6" data-wow-delay="0.3s">
+                    <div class="b-nav__logo " style="padding: 0 !important;">
+                        <h3><a href="home.html">Sai Empire Services (OPC) PVT. LTD. </a></h3>
+                    </div>
+
+                </div>
+                <p class="col-md-6" style="text-align: right; margin-top: 10px;"><span style="color: white;">Copyright © </span> <a href="http://netcom-india.com" target="_blank" style="font-size: 18px;">Designed By - NetCom Business Solutions</a> </p>
+
+                <!-- <div class="col-xs-8">
+						<div class="b-footer__content wow fadeInRight" data-wow-delay="0.3s">
+							<div class="b-footer__content-social">
+								<a href="https://https://www.facebook.com/saiempireopc/"><span class="fa fa-facebook-square"></span></a>
+								
+								<a href="https://www.instagram.com/sai__empire/?igshid=fbpxixgiouc2"><span class="fa fa-instagram"></span></a>
+								<a href="https://www.youtube.com/watch?v=XY3ioaSlSN4&feature=youtu.be"><span class="fa fa-youtube-square"></span></a>
+								
+							</div>
+							<nav class="b-footer__content-nav" >
+								<ul ><b>
+									<li><a href="index.html" style="color:#f76d2b;font-size:18px;">Home</a></li>
+									
+									
+									<li><a href="about.html" style="color:#f76d2b;font-size:18px;">About Us</a></li>
+									<li><a href="business-plan.html" style="color:#f76d2b;font-size:18px;">Services</a></li>
+									
+									
+									<li><a href="contacts.html" style="color:#f76d2b;font-size:18px;">Contact Us</a></li>
+								</b></ul>
+							</nav>
+						</div>
+					</div> -->
+            </div>
+        </div>
+    </footer>
+    <!--b-footer-->
+
+    <div style="position: fixed; right: -25px; top: 50%;  z-index: 999; transform: translate(-50%,-50%);">
+        <p><a href="tel:7071191111"><i class="fa fa-phone social" aria-hidden="true" style="background: #00008B;"></i></a></p>
+        <p><a href="contacts.html"><i class="fa fa-envelope social" aria-hidden="true" style="background: red"></i></a></p>
+        <!-- <p><a href="mailto:saiempire26@gmail.com" ><i class="fa fa-envelope social" aria-hidden="true" style="background: red"></i></a></p> -->
+        <p><a href="https://www.facebook.com/saiempireopc/"><i class="fa fa-facebook social" aria-hidden="true" style="background:blue; padding: 15px 17px;"></i></a></p>
+        <p><a href="https://www.instagram.com/sai__empire/?igshid=fbpxixgiouc2 "><i class="fa fa-instagram social" aria-hidden="true" style="background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%);;"></i></a></p>
+               <p><a href="https://www.youtube.com/watch?v=5_GDsUy8yio"><i class="fa fa-youtube social" aria-hidden="true" style="background: red;"></i></a></p>
+
+        <p><a href="https://api.whatsapp.com/send?phone=917071191111"><i class="fa fa-whatsapp social" aria-hidden="true" style="background: green;"></i></a></p>
+    </div>
+    <!--Main-->
+    <script src="js/jquery-1.11.3.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/modernizr.custom.js"></script>
+
+    <script src="assets/rendro-easy-pie-chart/dist/jquery.easypiechart.min.js"></script>
+    <script src="js/waypoints.min.js"></script>
+    <script src="js/jquery.easypiechart.min.js"></script>
+    <script src="js/classie.js"></script>
+
+    <!--Switcher-->
+    <script src="assets/switcher/js/switcher.js"></script>
+    <!--Owl Carousel-->
+    <script src="assets/owl-carousel/owl.carousel.min.js"></script>
+    <!--bxSlider-->
+    <script src="assets/bxslider/jquery.bxslider.js"></script>
+    <!-- jQuery UI Slider -->
+    <script src="assets/slider/jquery.ui-slider.js"></script>
+    <!--Contact form-->
+    <script src="assets/contact/jqBootstrapValidation.js"></script>
+    <script src="assets/contact/contact_me.js"></script>
+    <!--Theme-->
+    <script src="js/jquery.smooth-scroll.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/jquery.placeholder.min.js"></script>
+    <script src="js/theme.js"></script>
+
+    <script type="text/javascript">
+        $(function($) {
+            var addToAll = false;
+            var gallery = true;
+            var titlePosition = 'inside';
+            $(addToAll ? 'img' : 'img.fancybox').each(function() {
+                var $this = $(this);
+                var title = $this.attr('title');
+                var src = $this.attr('data-big') || $this.attr('src');
+                var a = $('<a href="#" class="fancybox"></a>').attr('href', src).attr('title', title);
+                $this.wrap(a);
+            });
+            if (gallery)
+                $('a.fancybox').attr('rel', 'fancyboxgallery');
+            $('a.fancybox').fancybox({
+                titlePosition: titlePosition
+            });
+        });
+        $.noConflict();
+    </script>
+</body>
+
+
+</html>
