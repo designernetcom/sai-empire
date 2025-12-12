@@ -136,6 +136,11 @@
 </section>
 
 <style>
+.b-pageHeader {
+    height: auto;
+    background: url() no-repeat center center !important;
+    background-size: cover; 
+}
 .custom-banner {
     margin-top: 61px;
   width: 100%;
@@ -157,36 +162,121 @@
                     <h2 class="s-titleDet">Contact Form</h2>
                 </header>
                 <div class="col-sm-12 col-md-6 col-lg-6">
-                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeGXd2uvS8gqkl0uToevPcXxj-OkA2cULb_dZ_cGQTLqKs2Og/viewform?embedded=true" 
-                    width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
-                    <!--<form id="myForm" action="" method="post" enctype="multipart/form-data">-->
-                    <!--    <div class="col-md-12">-->
-                    <!--        <div id="check1"></div>-->
-                    <!--    </div><br>-->
-                    <!--    <div class="form-group">-->
-                    <!--        <label><i class="fa fa-user" aria-hidden="true"></i> Name</label>-->
-                    <!--        <input type="text" name="name" id="name" class="form-control" placeholder="Enter Name">-->
-                    <!--    </div>-->
-                    <!--    <div class="form-group">-->
-                    <!--        <label><i class="fa fa-envelope" aria-hidden="true"></i> Email</label>-->
-                    <!--        <input type="email" name="email" id="email" class="form-control" placeholder="Enter Email">-->
-                    <!--    </div>-->
-                    <!--    <div class="form-group">-->
-                    <!--        <label><i class="fa fa-phone" aria-hidden="true"></i> Phone</label>-->
-                    <!--        <input type="phone" name="phone" id="phone" class="form-control" placeholder="Enter Nymber">-->
-                    <!--    </div>-->
-                    <!--    <div class="form-group">-->
-                    <!--        <label><i class="fa fa-comment" aria-hidden="true"></i> Message</label>-->
-                    <!--        <textarea rows="2" name="message" id="message" class="form-control" placeholder="Type Your Message"></textarea>-->
-                    <!--    </div>-->
-                    <!--    <div class="form-group">-->
-                    <!--        <div class="g-recaptcha" data-sitekey="6LdUGiEiAAAAAPBmk2gnd_IJrRMyFLjdcEUdynrO"></div>-->
-                    <!--    </div>-->
-                    <!--    <div class="form-group ">-->
-                    <!--        <button class="" type="submit" value="submit" id="btn_submit">Submit</button>-->
-                    <!--    </div>-->
-                    <!--</form>-->
-                    <!--<script src='https://www.google.com/recaptcha/api.js'></script>-->
+                    <!--<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeGXd2uvS8gqkl0uToevPcXxj-OkA2cULb_dZ_cGQTLqKs2Og/viewform?embedded=true" -->
+                    <!--width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0">Loadingâ€¦</iframe>-->
+                    
+                    
+                    
+              <form id="myForm" action="" method="post" enctype="multipart/form-data">
+    <div class="col-md-12">
+        <div id="check1"></div>
+    </div><br>
+
+    <div class="form-group">
+        <label><i class="fa fa-user" aria-hidden="true"></i> Name</label>
+        <input type="text" name="name" id="name" class="form-control" placeholder="Enter Name">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa fa-envelope" aria-hidden="true"></i> Email</label>
+        <input type="email" name="email" id="email" class="form-control" placeholder="Enter Email">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa fa-phone" aria-hidden="true"></i> Phone</label>
+        <input type="tel" name="phone" id="phone" class="form-control" placeholder="Enter Number">
+    </div>
+
+    <div class="form-group">
+        <label><i class="fa fa-comment" aria-hidden="true"></i> Message</label>
+        <textarea rows="2" name="message" id="message" class="form-control" placeholder="Type Your Message"></textarea>
+    </div>
+
+    <p>
+        <input type="checkbox" id="agree" name="agree" required>
+        I agree to receive messages from Sai Empire Pvt. Ltd and its representatives through WhatsApp, RCS, Email, and other communication channels.
+    </p>
+
+    <div class="form-group">
+        <button type="submit" id="btn_submit" class="btn btn-primary">Submit</button>
+    </div>
+</form>
+
+
+<script type="text/javascript">
+$(document).ready(function() {
+    $('#myForm').submit(function(e) {
+        e.preventDefault();
+
+        var name = $('#name').val().trim();
+        var email = $('#email').val().trim();
+        var phone = $('#phone').val().trim();
+        var message = $('#message').val().trim();
+
+        // Regex patterns
+        var name_regex = /^[a-zA-Z\s]+$/;
+        var email_regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        var phone_regex = /^\d{10}$/;
+
+        // Validation checks
+        if (!phone.match(phone_regex)) {
+            $('#check1').html('** Please Enter Valid 10 Digit Phone Number **').css("color", "red");
+            $("#phone").focus();
+            return false;
+        }
+
+        if (!name.match(name_regex) || name === "") {
+            $('#check1').html('** Please Enter Your Name **').css("color", "red");
+            $("#name").focus();
+            return false;
+        }
+
+        if (!email.match(email_regex) || email === "") {
+            $('#check1').html('** Please Enter Valid Email **').css("color", "red");
+            $("#email").focus();
+            return false;
+        }
+
+        if (message === "") {
+            $('#check1').html('** Please Enter Your Message **').css("color", "red");
+            $("#message").focus();
+            return false;
+        }
+
+        // If everything valid → disable button + send AJAX
+        $('#btn_submit').prop('disabled', true).text('Sending...');
+        var formData = new FormData($('#myForm')[0]);
+
+        $.ajax({
+            url: "contact_valid.php",
+            type: "POST",
+            data: formData,
+            contentType: false,
+            cache: false,
+            processData: false,
+            success: function(data) {
+                if (data === 'sent') {
+                    $('#btn_submit').prop('disabled', false).text('Sent');
+                    $('#check1').html('** Thank You For Contacting Us, We Will Contact You Soon.. **').css("color", "green");
+                    $("#myForm")[0].reset();
+                } else {
+                    $('#btn_submit').prop('disabled', false).text('Retry');
+                    $('#check1').html(data).css("color", "red");
+                }
+            }
+        });
+    });
+});
+</script>
+
+
+                    
+                    
+                    
+                    <script src='https://www.google.com/recaptcha/api.js'></script>
+                    
+                    
+                    
                 </div>
                 <div class="col-sm-12 col-md-6 col-lg-6" style="margin-top: 0px;">
                     <table class="table work">
@@ -209,51 +299,51 @@
                             </tr>
                             <tr style="background-color:#fb7e42">
                                 <td>Monday</td>
-                                <td>10:00 AM </td>
-                                <td>07:00 PM</td>
+                                <td>09:30 AM </td>
+                                <td>06:00 PM</td>
 
                             </tr>
                             <tr>
                                 <td>Tuesday</td>
-                                <td>10:00 AM </td>
-                                <td>07:00 PM</td>
+                               <td>09:30 AM </td>
+                                <td>06:00 PM</td>
 
 
                             </tr>
                             <tr style="background-color:#fb7e42">
                                 <td>Wednesday</td>
-                                <td>10:00 AM </td>
-                                <td>07:00 PM</td>
+                               <td>09:30 AM </td>
+                                <td>06:00 PM</td>
 
 
                             </tr>
                             <tr>
                                 <td>Thursday</td>
-                                <td>10:00 AM </td>
-                                <td>07:00 PM</td>
+                                <td>09:30 AM </td>
+                                <td>06:00 PM</td>
 
 
                             </tr>
                             <tr style="background-color:#fb7e42">
                                 <td>Friday</td>
-                                <td>10:00 AM </td>
-                                <td>07:00 PM</td>
+                                <td>09:30 AM </td>
+                                <td>06:00 PM</td>
 
 
                             </tr>
                             <tr>
                                 <td>Saturday</td>
-                                <td>10:00 AM </td>
-                                <td>07:00 PM</td>
+                                <td>09:30 AM </td>
+                                <td>06:00 PM</td>
 
 
                             </tr>
-                            <tr style="background-color:#fb7e42">
-                                <td>Sunday</td>
+                            <!--<tr style="background-color:#fb7e42">-->
+                            <!--    <td>Sunday</td>-->
 
-                                <td>11:00 AM</td>
-                                <td>05:00 PM</td>
-                            </tr>
+                            <!--    <td>11:00 AM</td>-->
+                            <!--    <td>05:00 PM</td>-->
+                            <!--</tr>-->
                         </tbody>
                     </table>
 
@@ -583,7 +673,7 @@ padding-left: 20px;
     <!--b-info-->
 <style>
     
-   /* ✅ Desktop view: Equal size cards and maps in one row */
+   /* âœ… Desktop view: Equal size cards and maps in one row */
   @media (min-width: 992px) {
   .logo-wrapper {
     padding-left: 0 !important;
@@ -609,12 +699,12 @@ padding-left: 20px;
 
     .b-info__map {
       flex: 1;
-                  margin-top: 151px; /* 👈 Moves the map down to align with email */
+                  margin-top: 151px; /* ðŸ‘ˆ Moves the map down to align with email */
     }
 
     .b-info__map iframe {
       width: 100%;
-      height: 220px; /* 👈 Equal height for all maps */
+      height: 220px; /* ðŸ‘ˆ Equal height for all maps */
       display: block;
       border: none;
     }
@@ -625,7 +715,7 @@ padding-left: 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      height: 220px; /* 👈 Ensures all contact sections match map height */
+      height: 220px; /* ðŸ‘ˆ Ensures all contact sections match map height */
       box-sizing: border-box;
     }
 
@@ -718,7 +808,7 @@ padding-left: 20px;
                     </div>
 
                 </div>
-                <p class="col-md-6" style="text-align: right; margin-top: 10px;"><span style="color: white;">Copyright © </span> <a href="http://netcom-india.com" target="_blank" style="font-size: 18px;">Designed By - NetCom Business Solutions</a> </p>
+                <p class="col-md-6" style="text-align: right; margin-top: 10px;"><span style="color: white;">Copyright Â© </span> <a href="http://netcom-india.com" target="_blank" style="font-size: 18px;">Designed By - NetCom Business Solutions</a> </p>
 
                 <!-- <div class="col-xs-8">
 						<div class="b-footer__content wow fadeInRight" data-wow-delay="0.3s">
@@ -752,7 +842,7 @@ padding-left: 20px;
         <p><a href="tel:7071191111"><i class="fa fa-phone social" aria-hidden="true" style="background: #00008B;"></i></a></p>
         <p><a href="contacts.html"><i class="fa fa-envelope social" aria-hidden="true" style="background: red"></i></a></p>
         <!-- <p><a href="mailto:saiempire26@gmail.com" ><i class="fa fa-envelope social" aria-hidden="true" style="background: red"></i></a></p> -->
-        <p><a href="https://www.facebook.com/saiempireopc/"><i class="fa fa-facebook social" aria-hidden="true" style="background:blue; padding: 15px 17px;"></i></a></p>
+        <p><a href="https://www.facebook.com/share/17StyQqyWv/?mibextid=wwXIfr"><i class="fa fa-facebook social" aria-hidden="true" style="background:blue; padding: 15px 17px;"></i></a></p>
         <p><a href="https://www.instagram.com/sai__empire/?igshid=fbpxixgiouc2 "><i class="fa fa-instagram social" aria-hidden="true" style="background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%);;"></i></a></p>
                <p><a href="https://www.youtube.com/watch?v=5_GDsUy8yio"><i class="fa fa-youtube social" aria-hidden="true" style="background: red;"></i></a></p>
 
@@ -773,92 +863,7 @@ padding-left: 20px;
     <script src="js/jquery.smooth-scroll.js"></script>
     <script src="js/wow.min.js"></script>
     <script src="js/jquery.placeholder.min.js"></script>
-    <script type="text/javascript">
-        $(document).ready(function(){
-          
-            $('#myForm').submit(function(e){
-                
-                e.preventDefault();
-                var name = $('#name').val();
-                var email = $('#email').val();
-                //var number = $('#rmPhoneNum').val();
-                var phone = $('#phone').val();
-                var message = $('#message').val();
-                var error = false;
-                var flg=1;
-               // alert(name);alert(email);alert(subject);
-                 var name_regex="^[a-zA-Z\\s]*$";
-                var email_regex =/\b(^(\S+@).+((\.com)|(\.net)|(\.edu)|(\.mil)|(\.gov)|(\.org)|(\.info)|(\.in)|(\.biz)|(\.aero)|(\.coop)|(\.museum)|(\.name)|(\.pro)|(\..{2,2}))$)\b/gi;
-               // var mobile_regex=/\d{10}/;
-         if (phone == "") 
-            {
-              $('#check1').html('** Please Enter Your phone **').css( "color", "red");
-              $("#phone").focus();
-              var error = true;
-              return false;
-            }
-           if(!name.match(name_regex) || name == "")
-            {
-              $('#check1').html('** Please Enter your Name **').css( "color", "red");
-              $("#name").focus();
-              var error = true;
-              return false;
-            }
-            if (!email.match(email_regex)|| email == "") 
-            {
-              $('#check1').html('** Please Enter Your Email Id **').css( "color", "red");
-              $("#email").focus();
-              var error = true;
-              return false;
-            }
-             
-            
-           
-            
-             if (message == "") 
-            {
-              $('#check1').html('** Please Enter Your Message **').css( "color", "red");
-              $("#message").focus();
-              var error = true;
-              return false;
-            } 
-            if(error!=true)
-                {
-                    $('#btn_submit').attr({'disabled' : 'true', 'value' : 'Sending...' });  
-                   var form = $('#myForm')[0];
-                    var formData = new FormData(form);
-                    $.ajax({
-                        url: "contact_valid.php", 
-                        type: "POST",             
-                        data: formData,
-                        contentType: false,       
-                        cache: false,             
-                        processData:false, 
-                        success: function(data) {
-                        
-                           
-                            if(data=='sent')
-                            {
-                                $('#btn_submit').removeAttr('disabled').attr('value', 'Sent')
-                                $('#check1').html('** Thank You For Contacting Us, We Will Contact You Soon.. **').css( "color", "green");
-                                 $("#myForm").get(0).reset();
-                                
-                            }
-                            else
-                            {
-                                    $('#btn_submit').removeAttr('disabled').attr('value', 'Retry');
-                                $('#check1').html(data).css("color","red");
-                            }
-                        }
-                    });
-                    return false;
-                }
-                else
-                {
-                    alert("error");
-                }
-            });
-        });
-    </script>
+   
+
 </body>
 </html>
